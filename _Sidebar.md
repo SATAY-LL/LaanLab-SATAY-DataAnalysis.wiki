@@ -8,4 +8,4 @@
 * [Zenodo Registry](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Zenodo-Registry)
 
 **Git and GitHub**
-* [Branch Management]
+* [Branch Management](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Branch-Management)
