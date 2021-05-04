@@ -7,7 +7,7 @@ The project has been granted support from the TU Delft Digital Competence Center
 Support the development of SATAY to enable easy 
 
 ### Project Goals
-1. Update documentation 
+1. Update documentation   
    a. Users (examples, tutorials, video’s)  
    b. Developers (contribution guide, API documentation)  
 1. Review, test, and improve structure of code base (for test framework)
