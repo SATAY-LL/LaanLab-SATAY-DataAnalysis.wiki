@@ -4,7 +4,7 @@ The project has been granted support from the TU Delft Digital Competence Center
 
 ### Assignment description
 
-Support the development of SATAY to enable easy 
+Support the development of SATAY to share the software package with the community
 
 ### Project Goals
 1. Update documentation   
