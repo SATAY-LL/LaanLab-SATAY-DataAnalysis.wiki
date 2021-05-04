@@ -6,7 +6,7 @@
 - [x] Use a [license](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/blob/master/LICENSE).
 - [x] Register the code in a community [registry](https://zenodo.org/record/4636310) [2].
 - [ ] Enable citation of the software [3,4].
-- [ ] Use a [software quality checklist]https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Software-Quality-Checklist [5].
+- [ ] Use a [software quality checklist](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Software-Quality-Checklist) [5].
 
 ### References: 
 [1] https://fair-software.nl/  
