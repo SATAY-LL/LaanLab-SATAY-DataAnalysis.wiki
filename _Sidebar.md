@@ -3,6 +3,6 @@
 * [DCC Project Goals](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Project-Goals)
 
 **FAIR**
-* [Fair Checklist]
-* [Software Checklist]
-* [Zenodo Registry]
+* [Fair Checklist](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/FAIR-Checklist)
+* [Software Checklist](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Software-Quality-Checklist)
+* [Zenodo Registry](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Zenodo-Registry)
