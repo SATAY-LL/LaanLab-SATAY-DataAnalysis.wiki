@@ -4,7 +4,7 @@ It is important that other researchers can cite both your papers as well as the 
 
 ## Setup 
 
-I have followed this [guide](https://guides.github.com/activities/citable-code/) to link the GitHub repository to the Zenodo registry.
+To link GitHub releases to the Zenodo registry, please follow this [guide](https://guides.github.com/activities/citable-code/).
 
 Important notes:
 - Zenodo will automatically archive and produce a new DOI when we release a new version of the software on GitHub. 
