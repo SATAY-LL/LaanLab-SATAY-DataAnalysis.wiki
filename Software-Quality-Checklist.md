@@ -1,4 +1,4 @@
-This Software Quuality Checklist is taken from: https://github.com/eurise-network/technical-reference/blob/v0.1/quality/software-checklist.rst
+This Software Quality Checklist is taken from: https://github.com/eurise-network/technical-reference/blob/v0.1/quality/software-checklist.rst
 
 General
 -------
