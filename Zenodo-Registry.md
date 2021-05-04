@@ -1,6 +1,6 @@
 ## Enable Citation 
 
-It is important that other researchers can cite both your papers as well as the accompanying software. [Zenodo](https://zenodo.org/) is a general-purpose open-access repository developed under the European OpenAIRE program and operated by CERN. It allows researchers to deposit research papers, data sets, research software, reports, and any other research related digital artifacts. For each submission, a persistent digital object identifier (DOI) is minted, which makes the stored items easily citeable.<sup>1</sup>
+It is important that other researchers can cite both your papers as well as the accompanying software. [Zenodo](https://zenodo.org/) is a general-purpose open-access repository developed under the European OpenAIRE program and operated by CERN. It allows researchers to deposit research papers, data sets, research software, reports, and any other research related digital artifacts. For each submission, a persistent digital object identifier (DOI) is minted, which makes the stored items easily citeable. [1]
 
 ## Setup 
 
