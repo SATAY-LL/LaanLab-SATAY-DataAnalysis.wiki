@@ -6,3 +6,6 @@
 * [Fair Checklist](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/FAIR-Checklist)
 * [Software Checklist](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Software-Quality-Checklist)
 * [Zenodo Registry](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Zenodo-Registry)
+
+**Git and GitHub**
+* [Branch Management]
