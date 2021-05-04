@@ -8,7 +8,7 @@ To link GitHub releases to the Zenodo registry, please follow this [guide](https
 
 Important notes:
 - Zenodo will automatically archive and produce a new DOI when we release a new version of the software on GitHub. 
-- Zenodo takes metadata from the configuration file [.zenodo.json](https://github.com/mitigation-controller/mitc/blob/main/.zenodo.json).
+- Zenodo takes metadata from the configuration file [.zenodo.json]
 
 ### References
 [1] https://en.wikipedia.org/wiki/Zenodo
