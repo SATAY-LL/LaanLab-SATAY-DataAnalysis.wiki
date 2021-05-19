@@ -8,7 +8,7 @@ Branch management is an important consideration for working collaboratively with
 1. Work on the code in the feature branch.
 1. Create a pull request on GitHub to merge the feature branch into the development branch.
 1. Repeat previous steps to implement more features. Best practice is to keep the pull requests small; this makes it easy to review and limits the possibilty of generating conflicts.
-1. When ready make a new release, create a release branch from the development branch.
+1. When ready to make a new release, create a release branch from the development branch.
 1. On the release branch: compile and package the software, update documentation.
 1. Create pull request to merge the release branch with the main branch. Delete release branch after merge.
 1. Create a new release in the main branch.
