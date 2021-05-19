@@ -10,7 +10,7 @@ Branch management is an important consideration for working collaboratively with
 1. Repeat previous steps to implement more features. Best practice is to keep the pull requests small; this makes it easy to review and limits the possibilty of generating conflicts.
 1. When ready to make a new release, create a release branch from the development branch.
 1. On the release branch: compile and package the software, update documentation.
-1. Create pull request to merge the release branch with the main branch. Delete release branch after merge.
+1. Create pull request to merge the release branch with the main branch and back into the development branch. Delete release branch after merge.
 1. Create a new release in the main branch.
 
 <img src="https://user-images.githubusercontent.com/15414938/110449882-f0639180-80c2-11eb-93a1-2688824c22cc.png" alt="git-model" width="500"/>
