@@ -6,6 +6,12 @@ In general, the `origin/master` branch is considered to be the main branch where
 
 When we work on specific features or bugs, we would like to do this in isolation to keep `origin/develop` clean. To do this, we use feature branches to develop new features for upcoming releases. When starting work on a new feature, branch off from `origin/develop` and develop the feature in isolation. When the feature is ready, create a pull request to merge the feature back into `origin/develop`. Once the feature branch is merge, it can be deleted.
 
+To make it clear for other developers you are working on, please use the following branch names
+- Feature: `feature/[name-of-feature]`
+- Bug fix: `bugfix/[issue-number]` (bug in `origin/develop`)
+- Hot fix: `hotfix/[issue-number]` (bug in `origin/master`)
+- Release: `release/[version]`
+
 ## Workflow examples
 **Aim:** implement new features into the code.
 1. General development of the code takes place on `origin/develop`. When you want to fix a bug or work on a new feature, first create an issue where you announce what you will be working on.
