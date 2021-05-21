@@ -6,12 +6,14 @@ In general, the `origin/master` branch is considered to be the main branch where
 
 When we work on specific features or bugs, we would like to do this in isolation to keep `origin/develop` clean. To do this, we use feature branches to develop new features for upcoming releases. When starting work on a new feature, branch off from `origin/develop` and develop the feature in isolation. When the feature is ready, create a pull request to merge the feature back into `origin/develop`. Once the feature branch is merge, it can be deleted.
 
-## Workflow example
-**Aim:** implement new features into the code and release a new version.
-1. Development of the code takes place on the development (or dev) branch. When you want to work on a new feature or fix a bug, create a new feature branch from the development branch. 
+## Workflow examples
+**Aim:** implement new features into the code.
+1. General development of the code takes place on `origin/develop`. When you want to work on a new feature or fix a bug, create a new feature branch from the development branch. 
 1. Work on the code in the feature branch.
 1. Create a pull request on GitHub to merge the feature branch into the development branch.
 1. Repeat previous steps to implement more features. Best practice is to keep the pull requests small; this makes it easy to review and limits the possibilty of generating conflicts.
+
+**Aim:** create a new release on `origin/master`.
 1. When ready to make a new release, create a release branch from the development branch.
 1. On the release branch: compile and package the software, update documentation.
 1. Create pull request to merge the release branch with the main branch and back into the development branch. Delete release branch after merge.
