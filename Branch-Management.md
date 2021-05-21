@@ -6,9 +6,9 @@ In general, the `origin/master` branch is considered to be the main branch where
 
 When we work on specific features or bugs, we would like to do this in isolation to keep `origin/develop` clean. To do this, we use feature branches to develop new features for upcoming releases. When starting work on a new feature, branch off from `origin/develop` and develop the feature in isolation. When the feature is ready, create a pull request to merge the feature back into `origin/develop`. Once the feature branch is merge, it can be deleted.
 
-To make it clear for other developers you are working on, please use the following branch names
+To make it clear for other developers what you are working on, please use the following branch names
 - Feature: `feature/[name-of-feature]`
-- Bug fix: `bugfix/[issue-number]` (for a bug in `origin/develop`)
+- Bug fix: `bugfix/[issue-number]` (for a bug in `origin/develop` or `origin/release/[version]`)
 - Hot fix: `hotfix/[issue-number]` (for a bug in `origin/master`)
 - Release: `release/[version]`
 
@@ -17,14 +17,14 @@ To make it clear for other developers you are working on, please use the followi
 1. General development of the code takes place on `origin/develop`. When you want to fix a bug or work on a new feature, first create an issue where you announce what you will be working on.
 1. When you want to work on a new feature or fix a bug, create a new feature branch from the development branch. 
 1. Work on the code in the feature branch.
-1. Create a pull request on GitHub to merge the feature branch into the development branch.
+1. Create a pull request on GitHub to merge the feature branch into the development branch when ready. A good practice is to invite another developer to review your feature.
 1. Repeat previous steps to implement more features. Best practice is to keep the pull requests small; this makes it easy to review and limits the possibilty of generating conflicts.
 
 **Aim:** create a new release on `origin/master`.
 1. When ready to make a new release, create a release branch from the development branch.
-1. On the release branch: compile and package the software, update documentation.
-1. Create pull request to merge the release branch with the main branch and back into the development branch. Delete release branch after merge.
-1. Create a new release in the main branch.
+1. On the release branch: compile and package the software, update documentation, update version, bugfixes, ...
+1. Create pull request to merge the release branch with the main branch and back into the development branch. 1. Delete release branch after merge.
+1. Create a [new release](https://docs.github.com/en/github/administering-a-repository/releasing-projects-on-github/managing-releases-in-a-repository) in the main branch.
 
 <img src="https://user-images.githubusercontent.com/15414938/110449882-f0639180-80c2-11eb-93a1-2688824c22cc.png" alt="git-model" width="500"/>
 
