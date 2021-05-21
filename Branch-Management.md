@@ -1,6 +1,10 @@
 ## Gitflow
 
-Branch management is an important consideration for working collaboratively with git and GitHub. Branching allows you to diverge from the main line of development and continue to do work without messing with that main line [1]. A good method for branch management is Gitflow [2]. The referenced [article](https://nvie.com/posts/a-successful-git-branching-model/) contains all information.
+Branch management is an important consideration for working collaboratively with git and GitHub. Branching allows you to diverge from the main line of development and continue to do work without messing with that main line [1]. A good method for branch management is Gitflow [2]. The referenced [article](https://nvie.com/posts/a-successful-git-branching-model/) contains all information.   
+
+In general, the `origin/master` branch is considered to be the main branch where the source code always reflects a _production-ready_ state, i.e. a stable source code that you would like to share with the community. The `origin/develop` branch is the main development branch where the source code always reflects a state with the latest delivered development changes for the next release. When the source code in the `origin/develop` branch reaches a stable point, it needs to be merged into `origin/master` and tagged with a release number.
+
+When we work on specific features or bugs, we would like to do this in isolation to keep `origin/develop` clean. To do this, we use feature branches to develop new features for upcoming releases. When starting work on a new feature, branch off from `origin/develop` and develop the feature in isolation. When the feature is ready, create a pull request to merge the feature back into `origin/develop`.
 
 ## Workflow example
 **Aim:** implement new features into the code and release a new version.
