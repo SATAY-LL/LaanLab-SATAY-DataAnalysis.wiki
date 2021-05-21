@@ -1,6 +1,6 @@
 ## Gitflow
 
-Branch management is an important consideration for working collaboratively with git and GitHub. Branching allows you to diverge from the main line of development and continue to do work without messing with that main line [1]. A good method for branch management is Gitflow [2]. The referenced article contains all information.
+Branch management is an important consideration for working collaboratively with git and GitHub. Branching allows you to diverge from the main line of development and continue to do work without messing with that main line [1]. A good method for branch management is Gitflow [2]. The referenced [article](https://nvie.com/posts/a-successful-git-branching-model/) contains all information.
 
 ## Workflow example
 **Aim:** implement new features into the code and release a new version.
