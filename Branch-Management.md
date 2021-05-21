@@ -8,7 +8,7 @@ When we work on specific features or bugs, we would like to do this in isolation
 
 To make it clear for other developers what you are working on, please use the following branch names
 - Feature: `feature/[name-of-feature]`
-- Bug fix: `bugfix/[issue-number]` (for a bug in `origin/develop` or `origin/release/[version]`)
+- Bug fix: `bugfix/[issue-number]` (for a bug in `origin/develop` or in `origin/release/[version]`)
 - Hot fix: `hotfix/[issue-number]` (for a bug in `origin/master`)
 - Release: `release/[version]`
 
