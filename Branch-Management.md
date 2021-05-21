@@ -8,7 +8,8 @@ When we work on specific features or bugs, we would like to do this in isolation
 
 ## Workflow examples
 **Aim:** implement new features into the code.
-1. General development of the code takes place on `origin/develop`. When you want to work on a new feature or fix a bug, create a new feature branch from the development branch. 
+1. General development of the code takes place on `origin/develop`. When you want to fix a bug or work on a new feature, first create an issue where you announce what you will be working on.
+1. When you want to work on a new feature or fix a bug, create a new feature branch from the development branch. 
 1. Work on the code in the feature branch.
 1. Create a pull request on GitHub to merge the feature branch into the development branch.
 1. Repeat previous steps to implement more features. Best practice is to keep the pull requests small; this makes it easy to review and limits the possibilty of generating conflicts.
