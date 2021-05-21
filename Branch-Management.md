@@ -4,7 +4,7 @@ Branch management is an important consideration for working collaboratively with
 
 In general, the `origin/master` branch is considered to be the main branch where the source code always reflects a _production-ready_ state, i.e. a stable source code that you would like to share with the community. The `origin/develop` branch is the main development branch where the source code always reflects a state with the latest delivered development changes for the next release. When the source code in the `origin/develop` branch reaches a stable point, it needs to be merged into `origin/master` and tagged with a release number.
 
-When we work on specific features or bugs, we would like to do this in isolation to keep `origin/develop` clean. To do this, we use feature branches to develop new features for upcoming releases. When starting work on a new feature, branch off from `origin/develop` and develop the feature in isolation. When the feature is ready, create a pull request to merge the feature back into `origin/develop`.
+When we work on specific features or bugs, we would like to do this in isolation to keep `origin/develop` clean. To do this, we use feature branches to develop new features for upcoming releases. When starting work on a new feature, branch off from `origin/develop` and develop the feature in isolation. When the feature is ready, create a pull request to merge the feature back into `origin/develop`. Once the feature branch is merge, it can be deleted.
 
 ## Workflow example
 **Aim:** implement new features into the code and release a new version.
