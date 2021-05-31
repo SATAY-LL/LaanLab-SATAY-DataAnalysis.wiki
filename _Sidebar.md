@@ -7,6 +7,10 @@
 * [Software Checklist](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Software-Quality-Checklist)
 * [Clean Code by uncle Bob](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Clean-Code)
 * [Zenodo Registry](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Zenodo-Registry)
+
+**Code base**
+* Dependency management
+* Code organisation
 * [Testing](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Testing)
 
 **Git and GitHub**
