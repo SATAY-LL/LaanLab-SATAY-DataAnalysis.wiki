@@ -11,6 +11,7 @@
 **Code base**
 * Dependency management
 * Code organisation
+* Naming conventions
 * [Testing](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Testing)
 
 **Git and GitHub**
