@@ -16,7 +16,7 @@ Code coverage measures the percentage of code under tests. A good goal would be 
 
 ## Continuous Integration
 
-- Use GitHub Actions for running tests
+- Use GitHub Actions for running tests (https://docs.github.com/en/actions/guides/building-and-testing-python)
 
 ### Resources
 - https://realpython.com/python-testing/ 
