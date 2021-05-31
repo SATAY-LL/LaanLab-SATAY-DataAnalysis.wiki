@@ -8,6 +8,10 @@ Type of tests:
 ## Writing tests
 
 ## Executing tests
+```
+pytest
+```
+
 
 ## Code coverage
 Code coverage measures the percentage of code under tests. A good goal would be to have at least 80% of the code base under unit testing.
