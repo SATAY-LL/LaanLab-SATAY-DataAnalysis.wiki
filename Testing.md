@@ -14,7 +14,9 @@ Code coverage measures the percentage of code under tests. A good goal would be 
 
 - Make use of [SonarCloud](https://sonarcloud.io/)
 
+## Continuous Integration
 
+- Use GitHub Actions for running tests
 
 ### Resources
 - https://realpython.com/python-testing/ 
