@@ -6,8 +6,6 @@ Type of tests:
 * **Regression test**: re-running all tests to ensure that the previously developed and tested code still performes after a code change.
 
 ## Writing tests
-
-## Executing tests
 `pytest` supports execution of unittest test cases. The real advantage of pytest comes by writing pytest test cases. pytest test cases are a series of functions in a Python file starting with the name `test_`.
 
 `pytest` has some other great features:
@@ -26,6 +24,9 @@ def test_sum():
 def test_sum_tuple():
     assert sum((1, 2, 3)) == 6, "Should be 6"
 ```
+
+## Executing tests
+
 
 
 ## Code coverage
