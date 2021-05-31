@@ -15,7 +15,7 @@ Type of tests:
 - Ability to rerun from the last failing test
 - An ecosystem of hundreds of plugins to extend the functionality
 
-Writing the TestSum test case example for pytest would look like this:
+Writing the sum test case example for pytest would look like this:
 
 ```
 def test_sum():
@@ -25,9 +25,12 @@ def test_sum_tuple():
     assert sum((1, 2, 3)) == 6, "Should be 6"
 ```
 
+Some general best practices:
+- Name of the test file should be the name of the function you want to test, prefixed by `test_`. Pytest will automatically recognize all tests with this convention.
+- Tests should be independent and never depend on another test/
+- Test for edge cases
+- 
 ## Executing tests
-
-
 
 ## Code coverage
 Code coverage measures the percentage of code under tests. A good goal would be to have at least 80% of the code base under unit testing.
@@ -41,3 +44,5 @@ Code coverage measures the percentage of code under tests. A good goal would be 
 ### Resources
 - https://realpython.com/python-testing/ 
 - https://realpython.com/pytest-python-testing/
+- https://www.tutorialspoint.com/pytest/pytest_quick_guide.htm
+- https://docs.pytest.org/en/6.2.x/goodpractices.html
