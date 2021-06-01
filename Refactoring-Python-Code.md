@@ -19,14 +19,14 @@ From: https://realpython.com/python-modules-packages/
 The first task in the script [transposon-mapping.py](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/blob/v1.0-beta.1/python_transposonmapping/transposonmapping_satay.py) is loading a BAM file. 
 ```
 #%% LOADING BAM FILE
-    if bamfile is None:
-        path = os.path.join('/home', 'gregoryvanbeek', 'Documents', 'data_processing')
-        # filename = 'E-MTAB-4885.WT2.bam'
-        filename = 'SRR062634.filt_trimmed.sorted.bam'
-        bamfile = os.path.join(path,filename)
-    else:
-        filename = os.path.basename(bamfile)
-        path = bamfile.replace(filename,'')
+if bamfile is None:
+    path = os.path.join('/home', 'gregoryvanbeek', 'Documents', 'data_processing')
+    # filename = 'E-MTAB-4885.WT2.bam'
+    filename = 'SRR062634.filt_trimmed.sorted.bam'
+    bamfile = os.path.join(path,filename)
+else:
+    filename = os.path.basename(bamfile)
+    path = bamfile.replace(filename,'')
 
 assert os.path.isfile(bamfile), 'Bam file not found at: %s' % bamfile #check if given bam file exists
 ```
@@ -36,12 +36,22 @@ This single task would be easier to maintain and test if it was a separate funct
 
 ```
 def verify_bamfile(path=None, filename=None):
+   """ 
+   Docstring 
+   """
    if path and filename:
        bamfile = os.path.join(path,filename)       
    elif not path or not filename:
        # Some default behaviour, such as looking for the .bam extension in the current folder
 
-assert os.path.isfile(bamfile), 'Bam file not found at: %s' % bamfile
+   assert os.path.isfile(bamfile), 'Bam file not found at: %s' % bamfile
+```
+This new function (or module) can then be added to a script `load_bamfile.py` in a folder containing all scripts pertaining to data importing. This script could then later also contain the import routines for bamfiles. The existing code in `transposon-mapping.py` can the be replaced with
+```
+from satay.importing import verify_bamfile
+PATH = "path/to/file"
+FILENAME = "filename.bam"
+verify_bamfile(path=PATH, filename=FILENAME)
 ```
 
 ## Code improvements
