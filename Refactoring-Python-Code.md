@@ -15,28 +15,56 @@ There are several advantages to modularizing code in a large application:
 
 From: https://realpython.com/python-modules-packages/
 
+### Example workflow
+The first task in the script [transposon-mapping.py](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/blob/v1.0-beta.1/python_transposonmapping/transposonmapping_satay.py) is loading a BAM file. 
+```
+#%% LOADING BAM FILE
+    if bamfile is None:
+        path = os.path.join('/home', 'gregoryvanbeek', 'Documents', 'data_processing')
+        # filename = 'E-MTAB-4885.WT2.bam'
+        filename = 'SRR062634.filt_trimmed.sorted.bam'
+        bamfile = os.path.join(path,filename)
+    else:
+        filename = os.path.basename(bamfile)
+        path = bamfile.replace(filename,'')
+
+assert os.path.isfile(bamfile), 'Bam file not found at: %s' % bamfile #check if given bam file exists
+```
+This single task would be easier to maintain and test if it was a separate function. Some observations:
+- The code is not loading a BAM file, merely locating one.
+- The code contains references to local files and folders
+
+```
+def verify_bamfile(path=None, filename=None):
+   if path and filename:
+       bamfile = os.path.join(path,filename)       
+   elif not path or not filename:
+       # Some default behaviour, such as looking for the .bam extension in the current folder
+
+assert os.path.isfile(bamfile), 'Bam file not found at: %s' % bamfile
+```
+
 ## Code improvements
 While you're refactoring the code base to make it more modular, you might find better ways of writing the code altogether. Might as well take the opportunity!
 
-### DRY
-**D**on't **R**epeat **Y**ourself.
+### Don't Repeat Yourself (DRY)
 
-### Comprehensions
-List comprehensions are one of the most iconic Python structures.
+### Remove commented out code
+Commented out code is confusing. It bloats the codebase and makes it difficult to follow the true execution paths of the code. It also gets in the way of genuine comments, which can become lost in a sea of out of date code lines. Since the code base is under version control, there is no risk of losing the code. Just give the commit where you delete the comments a suitable name and they will be easy to find.
 
-```
-my_numbers = [1,2,3,4,5]
-odd_numbers = []
-for item in my_numbers:
-  if item % 2 == 1:
-    odd_numbers.append(item)
-print(odd_numbers) # [1, 3, 5]
-```
+### Remove unneeded comments
 
-```
-my_numbers = [1,2,3,4,5]
-odd_numbers = [item for item in my_numbers if item % 2 == 1]
-```
+
+### Use comprehensions instead of for loops
+
+### Ternary Operator
+
+### Use enumerate() instead of range()
+
+### Join iterables with zip()
+
+### Use assignment expression
+
 
 
 ### Resources
