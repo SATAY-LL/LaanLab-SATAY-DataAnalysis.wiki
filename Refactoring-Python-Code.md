@@ -31,11 +31,11 @@ else:
 assert os.path.isfile(bamfile), 'Bam file not found at: %s' % bamfile #check if given bam file exists
 ```
 This single task would be easier to maintain and test if it was a separate function. Some observations:
-- The code is not loading a BAM file, merely locating one.
+- The code is not actually loading a BAM file, only verifying its presence.
 - The code contains references to local files and folders
 
 ```
-def verify_bamfile(path=None, filename=None):
+def verify_presence_bamfile(path=None, filename=None):
    """ 
    Docstring 
    """
@@ -49,14 +49,14 @@ def verify_bamfile(path=None, filename=None):
 This new function (or module) can then be added to a script `load_bamfile.py` in a folder containing all scripts pertaining to data importing. This script could then later also contain the import routines for bamfiles. The existing code in `transposon-mapping.py` can the be replaced with
 ```
 # Add to module import
-from satay.importing import verify_bamfile
+from satay.importing import verify_presence_bamfile
 
 # Set parameters, preferably in a separate config file
 PATH = "path/to/file"
 FILENAME = "filename.bam"
 
 # Run code
-verify_bamfile(path=PATH, filename=FILENAME)
+verify_presence_bamfile(path=PATH, filename=FILENAME)
 ```
 
 ## Code improvements
