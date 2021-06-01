@@ -9,7 +9,7 @@
 * [Zenodo Registry](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Zenodo-Registry)
 
 **Code base**
-* Code organisation
+* [Repository Structure](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Repository-Structure)
 * Naming conventions
 * [Testing](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Testing)
 
