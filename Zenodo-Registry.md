@@ -8,7 +8,7 @@ To link GitHub releases to the Zenodo registry, please follow this [guide](https
 
 Important notes:
 - Zenodo will automatically archive and produce a new DOI when we release a new version of the software on GitHub. 
-- Zenodo takes metadata from the configuration file [.zenodo.json]
+- Zenodo takes metadata from the configuration file [.zenodo.json]. For more info, look [here](https://stackoverflow.com/questions/57427477/how-to-template-zenodo-auto-release-archive).
 
 ### References
 [1] https://en.wikipedia.org/wiki/Zenodo
