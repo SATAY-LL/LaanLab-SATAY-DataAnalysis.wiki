@@ -11,6 +11,7 @@
 **Code base**
 * [Repository Structure](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Repository-Structure)
 * Naming conventions
+* Refactoring
 * [Testing](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Testing)
 
 **Dependencies**
