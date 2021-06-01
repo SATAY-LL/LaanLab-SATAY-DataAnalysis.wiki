@@ -9,9 +9,9 @@ LaanLab-SATAY-DataAnalysis/
 |   |-- analysis/
 |   |-- data/
 |   |-- exporting/
+|   |-- filtering/
 |   |-- importing/
 |   |-- plotting/
-|   |-- processing/
 |   |-- __init__.py
 |   |-- __version__.py
 |   |-- transposon-mapping.py
