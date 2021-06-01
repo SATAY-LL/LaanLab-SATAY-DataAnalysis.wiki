@@ -9,10 +9,13 @@
 * [Zenodo Registry](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Zenodo-Registry)
 
 **Code base**
-* Dependency management
 * Code organisation
 * Naming conventions
 * [Testing](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Testing)
+
+**Dependencies**
+* Conda environements
+* Docker
 
 **Git and GitHub**
 * [Branch Management](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Branch-Management)
