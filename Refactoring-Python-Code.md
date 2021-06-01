@@ -48,9 +48,14 @@ def verify_bamfile(path=None, filename=None):
 ```
 This new function (or module) can then be added to a script `load_bamfile.py` in a folder containing all scripts pertaining to data importing. This script could then later also contain the import routines for bamfiles. The existing code in `transposon-mapping.py` can the be replaced with
 ```
+# Add to module import
 from satay.importing import verify_bamfile
+
+# Set parameters, preferably in a separate config file
 PATH = "path/to/file"
 FILENAME = "filename.bam"
+
+# Run code
 verify_bamfile(path=PATH, filename=FILENAME)
 ```
 
