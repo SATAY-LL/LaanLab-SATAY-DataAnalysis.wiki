@@ -7,6 +7,7 @@ LaanLab-SATAY-DataAnalysis/
 |
 |-- satay/
 |   |-- analysis/
+|   |-- data/
 |   |-- exporting/
 |   |-- importing/
 |   |-- plotting/
