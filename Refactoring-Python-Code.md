@@ -34,6 +34,7 @@ This single task would be easier to maintain and test if it was a separate funct
 - The code is not actually loading a BAM file, only verifying its presence.
 - The code contains references to local files and folders
 
+This can be turned into a separate function with **one** task:
 ```
 def verify_presence_bamfile(path=None, filename=None):
    """ 
