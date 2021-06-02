@@ -61,7 +61,7 @@ verify_presence_bamfile(path=PATH, filename=FILENAME)
 Of course, if more filetypes need to be verified, then the refactored function can be made more general further still. 
 
 ## Code improvements
-While you're refactoring the code base to make it more modular, you might find better ways of writing the code altogether. Might as well take the opportunity!
+While you're refactoring the code base to make it more modular, you might find better ways of writing the code altogether. Might as well take the opportunity! Below are some pointers to think of.
 
 ### Don't Repeat Yourself (DRY)
 
