@@ -43,7 +43,8 @@ def verify_presence_bamfile(path=None, filename=None):
    if path and filename:
        bamfile = os.path.join(path,filename)       
    elif not path or not filename:
-       # Some default behaviour, such as looking for the .bam extension in the current folder
+       # Some default behaviour, such as looking for the .bam extension in the current folder. However,
+         this would add a second functionality to the function, namely find_bamfile
 
    assert os.path.isfile(bamfile), 'Bam file not found at: %s' % bamfile
 ```
