@@ -1,10 +1,16 @@
 ## Introduction
 
-Docker is an open platform for developing, shipping, and running applications. Docker provides the ability to package and run an application in a loosely isolated environment called a container. Containers are lightweight and contain everything needed to run the application, so you do not need to rely on what is currently installed on the host. You can easily share containers while you work, and be sure that everyone you share with gets the same container that works in the same way.
+Docker is an open platform for developing, shipping, and running applications. Docker provides the ability to package and run an application in a loosely isolated environment called a container. Containers are lightweight and contain everything needed to run the application, so you do not need to rely on what is currently installed on the host system. You can easily share containers while you work, and be sure that everyone you share with gets the same container that works in the same way.
+
+![image](https://user-images.githubusercontent.com/15414938/123805382-52543b00-d8ee-11eb-8f76-ae598d6fdb83.png)
+
+**Dockerfile** – is a text document that contains all the commands you would normally execute manually in order to build a Docker image. The instructions include a choice of Linux distribution and all the libraries we need to install into it. Docker can build images automatically by reading the instructions from a Dockerfile.
+**Docker Images** – are the basis of containers. A Docker image is an immutable (unchangeable) file that contains the source code, libraries, dependencies, tools, and other files needed for an application to run.
+**Docker Container** – A container is, ultimately, just a running image.
 
 ## Docker installation
 
-Docker can be installed on Windows, macOS, and Linux. Please visit the [Docker website](https://docs.docker.com/get-docker/) for download and installation instructions.
+Docker can be installed on Windows, macOS, and Linux. Please visit the [Docker website](https://docs.docker.com/get-docker/) for downloading and installation instructions.
 
 ### 
 
@@ -39,9 +45,11 @@ Computers with Windows operating systems do not automatically have a Unix Shell 
 ### X Windows System
 Docker doesn't have any build-in graphics, which means it cannot run desktop applications (such as the SATAY GUI) by default. For this, we require the X Windows System. The X Window System (X11, or simply X) is a windowing system for bitmap displays, common on Unix-like operating systems. X provides the basic framework for a GUI environment: drawing and moving windows on the display device and interacting with a mouse and a keyboard.
 
-If you are on a desktop Linux, you already have one. For macOS, you can download [XQuartz](https://www.xquartz.org/), and for Windows, try [VcXsrv](https://sourceforge.net/projects/vcxsrv/).
+If you are on a desktop Linux, you already have one. For macOS, you can download [XQuartz](https://www.xquartz.org/), and for Windows, we tested [VcXsrv](https://sourceforge.net/projects/vcxsrv/).
 
+Desktop applications will run in Docker and will try to communicate with the X server you’re running on your PC. They don’t need to know anything but the location of the X server and an optional display that they target. This is denoted by an environmental variable named `DISPLAY`, with the following syntax: `DISPLAY=xserver-host:0`. The number you see after the `:` is the display number; for the intents and purpose of this article, we will consider this to be equivalent to “0 is the primary display attached to the X server.”
 
+In order to set up the environment variable, we need to add the following code to the `docker run` command in the terminal:
 
 For macOS
 `-e DISPLAY=docker.for.mac.host.internal:0`
@@ -52,9 +60,13 @@ For Windows
 For Linux
 `--net=host -e DISPLAY=:0`
 
+With these commands (and an active X server on the host system), any graphical output inside the container will be shown on your own desktop. 
+
 ### Mount a volume
 
+The docker image with which you can spawn a container contains all the 
 
+For Windows
 
 ## Developers
 
