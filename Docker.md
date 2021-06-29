@@ -25,7 +25,7 @@ If you haven't run this command before, you will receive the message _Unable to 
 
 ## Users
 
-**TL;DR**
+### TL;DR
 1. Start your Xserver
 1. Open your (bash) terminal and use the following command to start a container from the satay image, mounting the current directory `$(pwd)` as the folder `/data` inside the container.
 
