@@ -63,8 +63,8 @@ With these commands (and an active X server on the host system), any graphical o
 
 The docker image with which you can spawn a container contains all the software and general datafiles. However, we still need to give the container access to your dataset. To do so, we can mount a directory on your own system inside the container with the following command structure: `-v <abs_path_host>:<abs_path_container>`. Assuming your terminal is opened inside the data folder on your system, the specific commands for the different operating systems mount this folder as the `/data` folder inside the container, are:
 
-For Windows in GitBash: `-v //$(pwd)/data:/data`
-For Windows in cmd: `-v //%cd%:/data
+For Windows in GitBash: `-v /$(pwd)/data:/data`
+For Windows in cmd: `-v %cd%:/data
 For macOS: 
 
 
