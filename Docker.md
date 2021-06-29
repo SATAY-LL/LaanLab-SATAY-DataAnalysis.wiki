@@ -10,7 +10,7 @@ Docker is an open platform for developing, shipping, and running applications. D
 
 ## Docker installation
 
-Docker can be installed on Windows, macOS, and Linux. Please visit the [Docker website](https://docs.docker.com/get-docker/) for downloading and installation instructions.
+Docker can be installed on Windows, macOS, and Linux. Please visit the [Docker website](https://docs.docker.com/get-docker/) for downloading and installation instructions. Note, you will need admin access to your system.
 
 ### 
 
