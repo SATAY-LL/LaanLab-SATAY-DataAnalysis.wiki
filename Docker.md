@@ -27,7 +27,7 @@ If you haven't run this command before, you will receive the message _Unable to 
 
 **TL;DR**
 1. Start your Xserver
-1. Open your (bash) terminal and use the following command to start a container from the satay image, mounting the current directory `$(pwd)` inside the container `/data`.
+1. Open your (bash) terminal and use the following command to start a container from the satay image, mounting the current directory `$(pwd)` as the folder `/data` inside the container.
 
 Windows (and WSL): `docker run --rm -it -e DISPLAY=host.docker.internal:0 -v /$(pwd):/data satay`   
 Linux: `docker run --rm -it --net=host -e DISPLAY=:0 -v $(pwd):/data satay`   
