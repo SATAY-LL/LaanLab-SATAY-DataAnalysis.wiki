@@ -72,10 +72,17 @@ With these commands (and an active X server on the host system), any graphical o
 
 The docker image with which you can spawn a container contains all the software and general datafiles. However, we still need to give the container access to your dataset. To do so, we can mount a directory on your own system inside the container with the following command structure: `-v <abs_path_host>:<abs_path_container>`. Assuming your terminal is opened inside the data folder on your system, the specific commands for the different operating systems mount this folder as the `/data` folder inside the container, are:
 
-For Windows in GitBash: `-v /$(pwd):/data`
-For Windows in cmd: `-v %cd%:/data`
-For Linux and macOS:  `-v $(pwd):/data`
+For Windows in GitBash: `-v /$(pwd):/data`   
+For Windows in cmd: `-v %cd%:/data`   
+For Linux and macOS:  `-v $(pwd):/data`   
 
+`$(pwd)` can be replaced with the absolute path of the datafolder, or be used to access subdirectories (e.g. `$(pwd)/data:data`).
+
+### Running a satay container
+
+Windows (and WSL): `docker run --rm -it -e DISPLAY=host.docker.internal:0 -v /$(pwd):/data satay`   
+Linux: `docker run --rm -it --net=host -e DISPLAY=:0 -v $(pwd):/data satay`   
+macOS: `docker run --rm -it -e DISPLAY=docker.for.mac.host.internal:0 -v $(pwd):/data satay`
 
 ## Developers
 
