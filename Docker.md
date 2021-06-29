@@ -78,6 +78,8 @@ For Linux and macOS:  `-v $(pwd):/data`
 
 `$(pwd)` can be replaced with the absolute path of the datafolder, or be used to access subdirectories (e.g. `$(pwd)/data:/data`).
 
+For more info, check this StackOverflow 
+
 ### Running a satay container
 
 To start a container from an image, we use the command `docker run <image_name>`. We also pass the additional flags `--rm` to delete the container after closing and `-it` to be able to interact with the container. Combining all arguments then leads to the following commands to run (and automatically close) the `satay` container:
@@ -88,5 +90,6 @@ macOS: `docker run --rm -it -e DISPLAY=docker.for.mac.host.internal:0 -v $(pwd):
 
 ## Developers
 
-How-to guide for developers
+- compose Dockerfile
+- build Docker image
 
