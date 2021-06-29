@@ -51,22 +51,22 @@ Desktop applications will run in Docker and will try to communicate with the X s
 
 In order to set up the environment variable, we need to add the following code to the `docker run` command in the terminal:
 
-For macOS
-`-e DISPLAY=docker.for.mac.host.internal:0`
+For macOS: `-e DISPLAY=docker.for.mac.host.internal:0`
 
-For Windows
-`-e DISPLAY=host.docker.internal:0`
+For Windows: `-e DISPLAY=host.docker.internal:0`
 
-For Linux
-`--net=host -e DISPLAY=:0`
+For Linux: `--net=host -e DISPLAY=:0`
 
 With these commands (and an active X server on the host system), any graphical output inside the container will be shown on your own desktop. 
 
 ### Mount a volume
 
-The docker image with which you can spawn a container contains all the 
+The docker image with which you can spawn a container contains all the software and general datafiles. However, we still need to give the container access to your dataset. To do so, we can mount a directory on your own system inside the container with the following command structure: `-v <abs_path_host>:<abs_path_container>`. Assuming your terminal is opened inside the data folder on your system, the specific commands for the different operating systems mount this folder as the `/data` folder inside the container, are:
 
-For Windows
+For Windows in GitBash: `-v //$(pwd)/data:/data`
+For Windows in cmd: `-v //%cd%:/data
+For macOS: 
+
 
 ## Developers
 
