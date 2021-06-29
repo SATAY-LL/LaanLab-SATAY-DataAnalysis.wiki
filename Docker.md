@@ -80,7 +80,7 @@ For Linux and macOS:  `-v $(pwd):/data`
 
 ### Running a satay container
 
-To start a container from an image, we use the command `docker run <image_name>`. We also pass the additional flags `--rm` to delete the container after closing and `-it` to be able to interact with the container. Combining all arguments then leads to the following commands to run (and automatically close) the satay container:
+To start a container from an image, we use the command `docker run <image_name>`. We also pass the additional flags `--rm` to delete the container after closing and `-it` to be able to interact with the container. Combining all arguments then leads to the following commands to run (and automatically close) the `satay` container:
 
 Windows (and WSL): `docker run --rm -it -e DISPLAY=host.docker.internal:0 -v /$(pwd):/data satay`   
 Linux: `docker run --rm -it --net=host -e DISPLAY=:0 -v $(pwd):/data satay`   
