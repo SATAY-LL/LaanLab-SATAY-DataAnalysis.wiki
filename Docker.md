@@ -4,8 +4,8 @@ Docker is an open platform for developing, shipping, and running applications. D
 
 ![image](https://user-images.githubusercontent.com/15414938/123805382-52543b00-d8ee-11eb-8f76-ae598d6fdb83.png)
 
-**Dockerfile** – is a text document that contains all the commands you would normally execute manually in order to build a Docker image. The instructions include a choice of Linux distribution and all the libraries we need to install into it. Docker can build images automatically by reading the instructions from a Dockerfile.
-**Docker Images** – are the basis of containers. A Docker image is an immutable (unchangeable) file that contains the source code, libraries, dependencies, tools, and other files needed for an application to run.
+**Dockerfile** – is a text document that contains all the commands you would normally execute manually in order to build a Docker image. The instructions include a choice of Linux distribution and all the libraries we need to install into it. Docker can build images automatically by reading the instructions from a Dockerfile.  
+**Docker Images** – are the basis of containers. A Docker image is an immutable (unchangeable) file that contains the source code, libraries, dependencies, tools, and other files needed for an application to run.  
 **Docker Container** – A container is, ultimately, just a running image.
 
 ## Docker installation
