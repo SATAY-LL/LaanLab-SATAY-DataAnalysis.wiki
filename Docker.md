@@ -76,9 +76,11 @@ For Windows in GitBash: `-v /$(pwd):/data`
 For Windows in cmd: `-v %cd%:/data`   
 For Linux and macOS:  `-v $(pwd):/data`   
 
-`$(pwd)` can be replaced with the absolute path of the datafolder, or be used to access subdirectories (e.g. `$(pwd)/data:data`).
+`$(pwd)` can be replaced with the absolute path of the datafolder, or be used to access subdirectories (e.g. `$(pwd)/data:/data`).
 
 ### Running a satay container
+
+To start a container from an image, we use the command `docker run`. We also pass the additional flags `--rm` to delete the container after closing and `-it` to be able to interact with the container. Combining all arguments then leads to the following commands to run (and automatically close) the satay container:
 
 Windows (and WSL): `docker run --rm -it -e DISPLAY=host.docker.internal:0 -v /$(pwd):/data satay`   
 Linux: `docker run --rm -it --net=host -e DISPLAY=:0 -v $(pwd):/data satay`   
