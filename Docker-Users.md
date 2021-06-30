@@ -15,7 +15,7 @@ Docker can be installed on Windows, macOS, and Linux. Please visit the [Docker w
 ### 
 
 ### Verify Docker installation
-Run the following commands in the terminal to verify your installation:
+Run the following commands in the terminal (see below) to verify your installation:
 - `docker --version`   
  Will output the version number
 - `docker run hello-world`  
