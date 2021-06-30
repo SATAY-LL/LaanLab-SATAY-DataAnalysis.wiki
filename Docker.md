@@ -76,7 +76,7 @@ For Linux and macOS:  `-v $(pwd):/data`
 
 `$(pwd)` can be replaced with the absolute path of the datafolder, or be used to access subdirectories (e.g. `$(pwd)/data:/data`).
 
-For more info, check this StackOverflow 
+For more info about mounting volumes, check this [StackOverflow question](https://stackoverflow.com/questions/41485217/mount-current-directory-as-a-volume-in-docker-on-windows-10)
 
 ### Running a satay container
 
