@@ -15,13 +15,11 @@ Docker can be installed on Windows, macOS, and Linux. Please visit the [Docker w
 ### 
 
 ### Verify Docker installation
-
-`docker --version`
-
-
-
-`docker run hello-world`  
-If you haven't run this command before, you will receive the message _Unable to find image: 'hello-world:latest' locally_. Docker will then proceed by downloading and running the latest version from [DockerHub](https://hub.docker.com/_/hello-world).
+Run the following commands in the terminal to verify your installation:
+- `docker --version`   
+ Will output the version number
+- `docker run hello-world`  
+Will output a welcome message. If you haven't run this command before, you will receive the message _Unable to find image: 'hello-world:latest' locally_. Docker will then proceed by downloading and running the latest version from [DockerHub](https://hub.docker.com/_/hello-world).
 
 ## Users
 
