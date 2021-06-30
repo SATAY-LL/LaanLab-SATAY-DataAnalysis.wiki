@@ -16,7 +16,7 @@
 
 **Dependencies**
 * [Conda Environments](https://github.com/SATAY-LL/LaanLab-SATAY-DataAnalysis/wiki/Conda-Environments)
-* [Docker](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Docker)
+* [Docker](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Docker-Users)
 
 **Git and GitHub**
 * [Branch Management](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Branch-Management)
