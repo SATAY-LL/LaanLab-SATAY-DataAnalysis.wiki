@@ -84,11 +84,6 @@ Windows (and WSL): `docker run --rm -it -e DISPLAY=host.docker.internal:0 -v /$(
 Linux: `docker run --rm -it --net=host -e DISPLAY=:0 -v $(pwd):/data satay`   
 macOS: `docker run --rm -it -e DISPLAY=docker.for.mac.host.internal:0 -v $(pwd):/data satay`
 
-## Developers
-
-- compose Dockerfile
-- build Docker image
-
 ## References
 - https://betterprogramming.pub/running-desktop-apps-in-docker-43a70a5265c4
 - https://coderefinery.github.io/installation/shell-and-git/#shell-and-git
