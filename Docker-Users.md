@@ -25,9 +25,9 @@ Will output a welcome message. If you haven't run this command before, you will 
 1. Start your Xserver
 1. Open your (bash) terminal and use the following command to start a container from the satay image, mounting the current directory `$(pwd)` as the folder `/data` inside the container.
 
-Windows (and WSL): `docker run --rm -it -e DISPLAY=host.docker.internal:0 -v /$(pwd):/data satay`   
-Linux: `docker run --rm -it --net=host -e DISPLAY=:0 -v $(pwd):/data satay`   
-macOS: `docker run --rm -it -e DISPLAY=docker.for.mac.host.internal:0 -v $(pwd):/data satay`
+Windows (and WSL): `docker run --rm -it -e DISPLAY=host.docker.internal:0 -v /$(pwd):/data mwakok/satay`   
+Linux: `docker run --rm -it --net=host -e DISPLAY=:0 -v $(pwd):/data mwakok/satay`   
+macOS: `docker run --rm -it -e DISPLAY=docker.for.mac.host.internal:0 -v $(pwd):/data mwakok/satay`
 
 
 ## Terminal access
@@ -78,9 +78,9 @@ For more info about mounting volumes, check this [StackOverflow question](https:
 
 To start a container from an image, we use the command `docker run <image_name>`. We also pass the additional flags `--rm` to delete the container after closing and `-it` to be able to interact with the container. Combining all arguments then leads to the following commands to run (and automatically close) the `satay` container:
 
-Windows (and WSL): `docker run --rm -it -e DISPLAY=host.docker.internal:0 -v /$(pwd):/data satay`   
-Linux: `docker run --rm -it --net=host -e DISPLAY=:0 -v $(pwd):/data satay`   
-macOS: `docker run --rm -it -e DISPLAY=docker.for.mac.host.internal:0 -v $(pwd):/data satay`
+Windows (and WSL): `docker run --rm -it -e DISPLAY=host.docker.internal:0 -v /$(pwd):/data mwakok/satay`   
+Linux: `docker run --rm -it --net=host -e DISPLAY=:0 -v $(pwd):/data mwakok/satay`   
+macOS: `docker run --rm -it -e DISPLAY=docker.for.mac.host.internal:0 -v $(pwd):/data mwakok/satay`
 
 ## References
 - https://betterprogramming.pub/running-desktop-apps-in-docker-43a70a5265c4
