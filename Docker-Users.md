@@ -21,9 +21,7 @@ Run the following commands in the terminal (see below) to verify your installati
 - `docker run hello-world`  
 Will output a welcome message. If you haven't run this command before, you will receive the message _Unable to find image: 'hello-world:latest' locally_. Docker will then proceed by downloading and running the latest version from [DockerHub](https://hub.docker.com/_/hello-world).
 
-## Users
-
-### TL;DR
+## TL;DR
 1. Start your Xserver
 1. Open your (bash) terminal and use the following command to start a container from the satay image, mounting the current directory `$(pwd)` as the folder `/data` inside the container.
 
@@ -32,7 +30,7 @@ Linux: `docker run --rm -it --net=host -e DISPLAY=:0 -v $(pwd):/data satay`
 macOS: `docker run --rm -it -e DISPLAY=docker.for.mac.host.internal:0 -v $(pwd):/data satay`
 
 
-### Terminal access
+## Terminal access
 
 **Linux**  
 The default Unix Shell for Linux operating systems is usually Bash. On most versions of Linux, it is accessible by running the [(Gnome) Terminal](https://help.gnome.org/users/gnome-terminal/stable/) or [(KDE) Konsole](https://konsole.kde.org/) or [xterm](https://en.wikipedia.org/wiki/Xterm), which can be found via the applications menu or the search bar. If your machine is set up to use something other than bash, you can run it by opening a terminal and typing `bash`.
@@ -49,7 +47,7 @@ For more info: [How To use a terminal on Mac](https://www.macworld.co.uk/how-to/
 Computers with Windows operating systems do not automatically have a Unix Shell program installed. We encourage you to use an emulator included in [Git for Windows](https://gitforwindows.org/), which gives you access to both Bash shell commands and Git. To install, please follow these [instructions](https://coderefinery.github.io/installation/shell-and-git/#shell-and-git).
 
 
-### X Windows System
+## X Windows System
 Docker doesn't have any build-in graphics, which means it cannot run desktop applications (such as the SATAY GUI) by default. For this, we require the X Windows System. The X Window System (X11, or simply X) is a windowing system for bitmap displays, common on Unix-like operating systems. X provides the basic framework for a GUI environment: drawing and moving windows on the display device and interacting with a mouse and a keyboard.
 
 If you are on a desktop Linux, you already have one. For macOS, you can download [XQuartz](https://www.xquartz.org/), and for Windows, we tested [VcXsrv](https://sourceforge.net/projects/vcxsrv/).
@@ -64,7 +62,7 @@ For Linux: `--net=host -e DISPLAY=:0`
 
 With these commands (and an active X server on the host system), any graphical output inside the container will be shown on your own desktop. 
 
-### Mount a volume
+## Mount a volume
 
 The docker image with which you can spawn a container contains all the software and general datafiles. However, we still need to give the container access to your dataset. To do so, we can mount a directory on your own system inside the container with the following command structure: `-v <abs_path_host>:<abs_path_container>`. Assuming your terminal is opened inside the data folder on your system, the specific commands for the different operating systems mount this folder as the `/data` folder inside the container, are:
 
@@ -76,7 +74,7 @@ For Linux and macOS:  `-v $(pwd):/data`
 
 For more info about mounting volumes, check this [StackOverflow question](https://stackoverflow.com/questions/41485217/mount-current-directory-as-a-volume-in-docker-on-windows-10)
 
-### Running a satay container
+## Running a satay container
 
 To start a container from an image, we use the command `docker run <image_name>`. We also pass the additional flags `--rm` to delete the container after closing and `-it` to be able to interact with the container. Combining all arguments then leads to the following commands to run (and automatically close) the `satay` container:
 
