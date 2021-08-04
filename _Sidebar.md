@@ -5,6 +5,7 @@
 **FAIR**
 * [Fair Checklist](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/FAIR-Checklist)
 * [Software Checklist](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Software-Quality-Checklist)
+* [Robust Software Checklist](https://github.com/SATAY-LL/LaanLab-SATAY-DataAnalysis/wiki/Ten-Simple-Rules-for-Making-Research-Software-More-Robust)
 * [Clean Code by uncle Bob](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Clean-Code)
 * [Zenodo Registry](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Zenodo-Registry)
 
